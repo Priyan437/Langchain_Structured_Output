@@ -1,0 +1,5 @@
+Langchain
+Langchain_huggingface
+typing
+dotenv 
+os
